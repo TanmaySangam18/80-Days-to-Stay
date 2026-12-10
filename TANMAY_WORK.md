@@ -235,21 +235,74 @@ Sprint file: `mycroft-sprint-status-nov12.xlsx` (shared via email Nov 13)
 
 ---
 
-## Contributors (as of Dec 3, 2026)
+### Dec 7–10, 2026 — Frictional PM Week 1
+
+- [x] **Dec 7–10** — Frictional PM Week 1 completed ✅ — 7/12 submitted by Wed EOD
+- [x] **Dec 8** — Reviewed and approved Sanjana Alapati Milestone 1 (BIE Job-Search Prototype) — merged to main ✅
+- [x] **Dec 9** — Received Nik email: Sanjana Rao last day Dec 11; her 10 contributors handed off to Tanmay starting Dec 14 ✅
+- [x] **Dec 9** — Responded to Mohan scheduling conflict — proposed call Thu Dec 10 after 3 PM EST ✅
+- [x] **Dec 9** — Emailed Nik re: Nilay repo access (CC Tanmay) — awaiting reply ✅
+- [x] **Dec 9** — Received Keya Goswami proactive check-in (joins Dec 14) — acknowledged ✅
+- [x] **Dec 9** — Received Muskan Khandelwal weekly update — acknowledged ✅
+- [x] **Dec 10** — Received Anjana Nambiar weekly update (fully compliant) ✅
+- [x] **Dec 10** — Received Simba Chinombe weekly update (fully compliant) ✅
+- [x] **Dec 10** — Received Sanjana Alapati weekly update (fully compliant, PR #93 still unmerged) ✅
+- [x] **Dec 10** — Received Nilay Raut weekly update (compliant, on PR branch — no push access yet) ✅
+- [x] **Dec 10** — Received Uday Sonawane weekly update (Drive links — not verified public) ✅
+- [x] **Dec 10** — Frictional log Dec 7–10 written ✅ — 2026-12-07-pm-week5/FRICTIONAL.md pushed to TanmaySangam18/humanitarians-youtube
+- [x] **Dec 10** — slides.html Dec 7–10 updated ✅ — pushed to TanmaySangam18/humanitarians-youtube/fellows/tanmay-s/slides.html
+- [ ] **Dec 11 (Fri)** — Send PM Weekly Report to Nik — covers Frictional PM Week 1 results
+- [ ] **Dec 11 (Fri)** — Reply to Keya — what publishing workflow testing involves
+- [ ] **Dec 11 (Fri)** — Reply to Muskan — medical accommodation (brief text update + links OK)
+- [ ] **Dec 11 (Fri)** — Reply to Sanjana — confirm Milestone 1 demo scheduling
+- [ ] **Dec 11 (Fri)** — Email to Nik: PR #93 nudge (Sanjana asked twice) + Nilay repo access
+- [ ] **Dec 14** — Send onboarding email to 10 incoming contributors (Akshay, Jainil, Vikhyat, Likhith, Keya, Anant, Gomathy, Boopesh, Usha, Sanjiv)
+- [ ] **Weekly team meeting** — calendar invite still not sent. Simba explicitly asked about Mycroft meeting this week. 3 weeks overdue.
+- [ ] **Dec 15** — SmartRecruiters ATS scraper
+
+**Frictional PM Week 1 Compliance (Dec 7–10):**
+| Contributor | Report | Links | Slides | Frictional Log |
+|---|---|---|---|---|
+| Anjana Nambiar | ✅ | ✅ All open | ✅ | ✅ |
+| Sanjana Alapati | ✅ | ✅ | ✅ | ✅ |
+| Simba Chinombe | ✅ | ✅ | ✅ | ✅ |
+| Nilay Raut | ✅ | ✅ (PR branch) | ✅ (PR branch) | ✅ (PR branch) |
+| Uday Sonawane | ✅ | ⚠️ Drive links | ⚠️ unverified | ⚠️ unverified |
+| Muskan Khandelwal | ✅ | ✅ | ⚠️ unverified | ⚠️ unverified |
+| Keya Goswami | ✅ (joins Dec 14) | ✅ | ✅ | ✅ |
+| Mohan Krishna | ❌ | ❌ | ❌ | ❌ |
+| Tanmay V. Kulkarni | ❌ | ❌ | ❌ | ❌ |
+| Om Mali | ❌ | ❌ | ❌ | ❌ |
+| Asavari Shejwal | ❌ | ❌ | ❌ | ❌ |
+| Abisha | ❌ | ❌ | ❌ | ❌ |
+
+---
+
+## Contributors (as of Dec 10, 2026)
 
 | Name | Project | Email | Status |
 |------|---------|-------|--------|
-| Sanjana Alapati | Reallocation Engine / Job Liveness | sanjanaalapati02@gmail.com | ✅ Active |
-| Abisha | AI Jobs Platform / Analytics | unknown | 🔴 Silent since Nov 17 — 16+ days. Chase pending. |
-| Mohan Krishna Thiriveedhi | Agents — Project Ledger | mohankrishnathiriveedhi27@gmail.com | ✅ Active. Agreement 11/01/2026–01/31/2027 |
-| Simba Chinombe | Mycroft — Adaptive Model Routing | unknown | ✅ Active |
-| Asavari Shejwal | Mycroft — SEC Filings Agent | shejwal.a@northeastern.edu | ⚠️ Remediation due Nov 20 — still unverified |
-| Anjana Nambiar | Mycroft — ECIS System | anjanasasinambiar@gmail.com | ✅ Active. Replied Dec 3 with slides guidance. |
-| Uday Sonawane | Mycroft — Adaptive Learning | unknown | ✅ Active since Aug. Reports to Tanmay only. |
-| Tanmay Vivek Kulkarni | Mycroft — Financial Services Recipes | unknown | ✅ Active. PRs #90, #94, #97 merged. This week: What-If Simulation Agent. |
-| Om Mali | Mycroft | malion9393@gmail.com | ✅ Active. 3 consecutive weekly video reports (Nov 9–29). Replied Dec 3. |
-| Nilay Raut | Agents — Hallucination Verification (LLM/RAG) | unknown | ✅ New Dec 5. ID #331, referred by Rishabh. Research paper approved Nov 17. PR #485 posted. Onboarding today. |
-| Muskan Khandelwal | Madison — Vendor Intelligence Platform | unknown (emailed Dec 6) | ⚠️ New Dec 6. Medical travel. Previous PM was Shradha. Onboarding today. CC Nina for Madison day-to-day. |
+| Sanjana Alapati | Reallocation Engine / Job Liveness | sanjanaalapati02@gmail.com | ✅ Active. Milestone 1 merged Dec 8. PR #93 awaiting Nik merge. |
+| Abisha | AI Jobs Platform / Analytics | unknown | 🔴 Silent 23+ days. Chase through Sanjana sent Dec 6. No surface yet. |
+| Mohan Krishna Thiriveedhi | Agents — Project Ledger | mohankrishnathiriveedhi27@gmail.com | ⚠️ No report Dec 7–10. Asked for call Dec 10. Drive links unverified. Agreement 11/01/2026–01/31/2027. |
+| Simba Chinombe | Mycroft — Adaptive Model Routing | unknown | ✅ Active. Frictional PM Week 1 fully compliant. Asked about Mycroft meeting. |
+| Asavari Shejwal | Mycroft — SEC Filings Agent | shejwal.a@northeastern.edu | 🔴 6-week gap since Oct 31. Escalated Dec 6 hard deadline Dec 7 — no response. High termination risk Jan. |
+| Anjana Nambiar | Mycroft — ECIS System | anjanasasinambiar@gmail.com | ✅ Active. Frictional PM Week 1 fully compliant. RL model, 3 AI benchmarks, portfolio sim. |
+| Uday Sonawane | Mycroft — Adaptive Learning | unknown | ⚠️ Submitted Week 1. Drive links — not verified public. PRs #554 + #555. |
+| Tanmay Vivek Kulkarni | Mycroft — Financial Services Recipes | unknown | ❌ No update Frictional PM Week 1. No explanation. |
+| Om Mali | Mycroft | malion9393@gmail.com | ❌ No update Frictional PM Week 1. No explanation. |
+| Nilay Raut | Agents — Hallucination Verification (LLM/RAG) | unknown | ✅ Active. Week 1 compliant (on PR branch). No push access — emailed Nik Dec 9. |
+| Muskan Khandelwal | Madison — Vendor Intelligence Platform | unknown | ✅ Active. Medical travel. Week 1 submitted. Slides/frictional on fellows folder (unverified). |
+| **Keya Goswami (joining Dec 14)** | Publishing Workflow Testing | keyagoswami2024@gmail.com | ✅ Proactive check-in Dec 9. Fellows folder live, weeks 7–9 merged. |
+| **Akshay Chavan (joining Dec 14)** | Publishing Notifications | unknown | — Sanjana Rao handoff |
+| **Jainil Shah (joining Dec 14)** | Publishing Notifications | unknown | — Sanjana Rao handoff |
+| **Vikhyat Raghumanda (joining Dec 14)** | Upload + Format Checks | unknown | — Sanjana Rao handoff |
+| **Likhith Reddy (joining Dec 14)** | Upload + Format Checks | unknown | — Sanjana Rao handoff |
+| **Anant Soni (joining Dec 14)** | RL Environments | unknown | — Sanjana Rao handoff |
+| **Gomathy Selvamuthiah (joining Dec 14)** | Mycroft | unknown | — Sanjana Rao handoff |
+| **Boopesh Mohanraj (joining Dec 14)** | AI + Finance | unknown | — Sanjana Rao handoff |
+| **Usha Sharma (joining Dec 14)** | ESG Research + RAMAN Video | unknown | — Sanjana Rao handoff |
+| **Sanjiv MC (joining Dec 14)** | AI+1 | unknown | — Sanjana Rao handoff |
 
 ---
 
