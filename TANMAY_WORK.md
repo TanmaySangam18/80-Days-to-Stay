@@ -217,21 +217,20 @@ Sprint file: `mycroft-sprint-status-nov12.xlsx` (shared via email Nov 13)
 - [x] **Dec 3** — Replied to Tanmay Vivek Kulkarni ✅ — acknowledged PRs #90, #94, #97 merged; affirmed What-If Simulation Agent plan; Friday EOD check-in
 - [x] **Dec 3** — Replied to Om Mali ✅ — malion9393@gmail.com, Mycroft contributor. 3 consecutive weekly video reports (Nov 9–29). Onboarded to weekly update cadence, frictional log, slides.html. Asked for GitHub ID.
 - [x] **Dec 3** — Emailed Nik ✅ — CrossAgent deck follow-up (sent Thanksgiving week) + PR #409 bump. Reply on CrossAgent thread. Offered to walk through deck at Tuesday office hours.
-- [ ] **Abisha chase** — email unknown, 16+ days silent. Pending.
+- [x] **Abisha chase** — email found (yadukoot.a@northeastern.edu) via Sanjana Dec 6. She is Nik's TA. Direct email sent Dec 10. New deadline Fri Dec 12.
 - [ ] **Weekly team meeting calendar invite** — pending day/time/platform decision.
-- [ ] **Fri Dec 5** — Send PM weekly report to Nik (drafted Dec 3, sending after Friday EOD team responses come in).
+- [x] **Fri Dec 5 (sent Dec 6)** — PM weekly report sent to Nik ✅ — 1 day late
 - [x] **Sun Dec 6** — Replied to Nik Frictional PM email ✅ — confirmed Wed EOD cutoff, team relay sent
 - [x] **Sun Dec 6** — Team relay email sent ✅ — Frictional PM instructions to all 9 contributors
 - [x] **Sun Dec 6** — Frictional log Dec 1–6 written ✅ — 2026-12-01-pm-week4/FRICTIONAL.md
 - [x] **Sun Dec 6** — slides.html Dec 1–6 built ✅ — fellows-local/slides/slides.html (7 slides)
-- [ ] **Sun Dec 6** — Escalate Asavari — 5-week gap, hard deadline Mon Dec 7
-- [ ] **Sun Dec 6** — Chase Abisha through Sanjana
-- [ ] **Sun Dec 6** — Reply to Nilay Raut — welcome + onboarding
-- [ ] **Sun Dec 6** — Reply to Muskan Khandelwal — welcome + onboarding
-- [ ] **Sun Dec 6** — Reply to Sanjana — slides.html every week + confirm frictional log
-- [ ] **Sun Dec 6** — Send overdue PM weekly report to Nik
-- [ ] **Sun Dec 6** — Email Mohan — make Drive video links public
-- [ ] **Sun Dec 6** — Bump Nik on PR #409
+- [x] **Sun Dec 6** — Escalated Asavari ✅ — hard deadline Mon Dec 7 sent
+- [x] **Sun Dec 6** — Chased Abisha through Sanjana ✅ — Sanjana replied with email + forwarded message
+- [x] **Sun Dec 6** — Replied to Nilay Raut ✅ — welcome + onboarding sent
+- [x] **Sun Dec 6** — Replied to Muskan Khandelwal ✅ — welcome + onboarding sent
+- [x] **Sun Dec 6** — Replied to Sanjana ✅ — slides.html weekly + frictional log confirmed
+- [x] **Sun Dec 6** — Emailed Mohan ✅ — Drive video links public requested
+- [ ] **Sun Dec 6** — Bump Nik on PR #409 ⚠️ STILL OPEN — tanmay-s NOT on nikbearbrown main
 
 ---
 
@@ -251,13 +250,21 @@ Sprint file: `mycroft-sprint-status-nov12.xlsx` (shared via email Nov 13)
 - [x] **Dec 10** — Received Uday Sonawane weekly update (Drive links — not verified public) ✅
 - [x] **Dec 10** — Frictional log Dec 7–10 written ✅ — 2026-12-07-pm-week5/FRICTIONAL.md pushed to TanmaySangam18/humanitarians-youtube
 - [x] **Dec 10** — slides.html Dec 7–10 updated ✅ — pushed to TanmaySangam18/humanitarians-youtube/fellows/tanmay-s/slides.html
-- [ ] **Dec 11 (Fri)** — Send PM Weekly Report to Nik — covers Frictional PM Week 1 results
-- [ ] **Dec 11 (Fri)** — Reply to Keya — what publishing workflow testing involves
-- [ ] **Dec 11 (Fri)** — Reply to Muskan — medical accommodation (brief text update + links OK)
+- [x] **Dec 10 (Thu)** — Sent Email A to Mohan ✅ — submit REPORT.md + FRICTIONAL.md today; next = preview site (PR #16 blocker)
+- [x] **Dec 10 (Thu)** — Sent Email B to Tanmay K. ✅ — missing Week 1, post today
+- [x] **Dec 10 (Thu)** — Sent Email C to Om Mali ✅ — acknowledged Dec 1–6 sub, need Dec 7–10 folder
+- [x] **Dec 10 (Thu)** — Asavari resigned ✅ — uploaded final work, left org. Reply sent acknowledging, pointed to HR.
+- [x] **Dec 10 (Thu)** — Direct email to Abisha ✅ — yadukoot.a@northeastern.edu, deadline Fri Dec 12
+- [x] **Dec 10 (Thu)** — Replied to Nilay weekly update ✅ — acknowledged 74% finding, confirmed access chase
+- [x] **Dec 10 (Thu)** — REPORT.md for Dec 7–10 written + pushed ✅ — TanmaySangam18/humanitarians-youtube
+- [x] **Dec 10 (Thu)** — REPORT.md corrected ✅ — 6/11 (not 7/12), Asavari = resigned
+- [ ] **Dec 10 (Thu)** — Send consolidated email to Nik (5 items: PR #409 + PR #93 + Nilay access + PR #16 + Asavari resigned)
+- [ ] **Dec 11 (Fri)** — PM Weekly Report to Nik — just the GitHub link to REPORT.md
+- [ ] **Dec 11 (Fri)** — Reply to Keya — publishing workflow expectations
+- [ ] **Dec 11 (Fri)** — Reply to Muskan — medical accommodation
 - [ ] **Dec 11 (Fri)** — Reply to Sanjana — confirm Milestone 1 demo scheduling
-- [ ] **Dec 11 (Fri)** — Email to Nik: PR #93 nudge (Sanjana asked twice) + Nilay repo access
-- [ ] **Dec 14** — Send onboarding email to 10 incoming contributors (Akshay, Jainil, Vikhyat, Likhith, Keya, Anant, Gomathy, Boopesh, Usha, Sanjiv)
-- [ ] **Weekly team meeting** — calendar invite still not sent. Simba explicitly asked about Mycroft meeting this week. 3 weeks overdue.
+- [ ] **Dec 14** — Onboarding email to 10 incoming contributors (Akshay, Jainil, Vikhyat, Likhith, Keya, Anant, Gomathy, Boopesh, Usha, Sanjiv)
+- [ ] **Weekly team meeting** — calendar invite 3 weeks overdue. Simba explicitly asked.
 - [ ] **Dec 15** — SmartRecruiters ATS scraper
 
 **Frictional PM Week 1 Compliance (Dec 7–10):**
@@ -283,15 +290,15 @@ Sprint file: `mycroft-sprint-status-nov12.xlsx` (shared via email Nov 13)
 | Name | Project | Email | Status |
 |------|---------|-------|--------|
 | Sanjana Alapati | Reallocation Engine / Job Liveness | sanjanaalapati02@gmail.com | ✅ Active. Milestone 1 merged Dec 8. PR #93 awaiting Nik merge. |
-| Abisha | AI Jobs Platform / Analytics | unknown | 🔴 Silent 23+ days. Chase through Sanjana sent Dec 6. No surface yet. |
+| Abisha | AI Jobs Platform / Analytics | yadukoot.a@northeastern.edu | 🔴 Silent 23+ days. She is Nik's TA (confirmed by Sanjana Dec 6). Sanjana forwarded Dec 6 message. Direct email sent Dec 10. New deadline: Fri Dec 12. |
 | Mohan Krishna Thiriveedhi | Agents — Project Ledger | mohankrishnathiriveedhi27@gmail.com | ⚠️ No report Dec 7–10. Asked for call Dec 10. Drive links unverified. Agreement 11/01/2026–01/31/2027. |
-| Simba Chinombe | Mycroft — Adaptive Model Routing | unknown | ✅ Active. Frictional PM Week 1 fully compliant. Asked about Mycroft meeting. |
-| Asavari Shejwal | Mycroft — SEC Filings Agent | shejwal.a@northeastern.edu | 🔴 6-week gap since Oct 31. Escalated Dec 6 hard deadline Dec 7 — no response. High termination risk Jan. |
+| Simba Chinombe | Mycroft — Adaptive Model Routing | schinomb@mail.yu.edu | ✅ Active. Frictional PM Week 1 fully compliant. Asked about Mycroft meeting. |
+| Asavari Shejwal | Mycroft — SEC Filings Agent | shejwal.a@northeastern.edu | ⬜ RESIGNED Dec 6. Uploaded final frictional PMs + GitHub links. Joined another org. Asking HR for relieving letter. |
 | Anjana Nambiar | Mycroft — ECIS System | anjanasasinambiar@gmail.com | ✅ Active. Frictional PM Week 1 fully compliant. RL model, 3 AI benchmarks, portfolio sim. |
 | Uday Sonawane | Mycroft — Adaptive Learning | unknown | ⚠️ Submitted Week 1. Drive links — not verified public. PRs #554 + #555. |
-| Tanmay Vivek Kulkarni | Mycroft — Financial Services Recipes | unknown | ❌ No update Frictional PM Week 1. No explanation. |
-| Om Mali | Mycroft | malion9393@gmail.com | ❌ No update Frictional PM Week 1. No explanation. |
-| Nilay Raut | Agents — Hallucination Verification (LLM/RAG) | unknown | ✅ Active. Week 1 compliant (on PR branch). No push access — emailed Nik Dec 9. |
+| Tanmay Vivek Kulkarni | Mycroft — Financial Services Recipes | kulkarnitanmay9802@gmail.com | ❌ No update Frictional PM Week 1. No explanation. |
+| Om Mali | Mycroft | malion9393@gmail.com | ⚠️ Dec 1–6 submitted (21 hrs, PR #522). Dec 7–10 folder missing. Email sent Dec 10. GitHub: maliom939. Active since Jul 2026. |
+| Nilay Raut | Agents — Hallucination Verification (LLM/RAG) | (via GitHub: NilayRaut) | ✅ Active. Week 1 compliant (on PR branch). No push access — emailed Nik Dec 9, Tanmay CC'd. GitHub: NilayRaut. |
 | Muskan Khandelwal | Madison — Vendor Intelligence Platform | unknown | ✅ Active. Medical travel. Week 1 submitted. Slides/frictional on fellows folder (unverified). |
 | **Keya Goswami (joining Dec 14)** | Publishing Workflow Testing | keyagoswami2024@gmail.com | ✅ Proactive check-in Dec 9. Fellows folder live, weeks 7–9 merged. |
 | **Akshay Chavan (joining Dec 14)** | Publishing Notifications | unknown | — Sanjana Rao handoff |
